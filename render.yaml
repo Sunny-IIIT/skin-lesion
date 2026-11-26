@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: dermscope-skin-lesion
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "8000"

@@ -1,8 +1,24 @@
 # Skin Lesion Detection, Segmentation & Classification — IPCV Course Project
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Sunny-IIIT/skin-lesion)
+
 A clean, modular, full-stack Image Processing and Computer Vision (IPCV) academic research project combining **classical morphological image processing**, **deep learning segmentation (`smp.Unet`)**, **ABCD + GLCM feature engineering**, **EfficientNet-B0 classification with Grad-CAM explainability**, a **FastAPI** backend, and a **Next.js + TypeScript + Tailwind CSS** clinical-research workbench.
 
 > **Disclaimer:** *ACADEMIC RESEARCH PROTOTYPE ONLY — NOT FOR MEDICAL DIAGNOSIS.* All predictions, heatmaps, and morphometric measurements are strictly for IPCV coursework, algorithmic benchmarking, and educational demonstration.
+
+---
+
+## Live Demo Options (Directly from GitHub)
+
+> **Why not GitHub Pages (`github.io`)?** GitHub Pages only hosts static HTML/JS/CSS and cannot execute Python, FastAPI, OpenCV, or PyTorch models (`U-Net` + `EfficientNet-B0`). Use one of the zero-setup cloud options below to launch the full app:
+
+1. **GitHub Codespaces (Runs directly from GitHub — no external account needed):**
+   Click the **[Open in GitHub Codespaces](https://codespaces.new/Sunny-IIIT/skin-lesion)** badge above. `.devcontainer/devcontainer.json` automatically installs dependencies, builds the frontend, starts the unified server on port `8000`, and opens the live preview tab.
+2. **Hugging Face Spaces (Free Permanent Public URL via included `Dockerfile`):**
+   - Create a new Space on [huggingface.co/new-space](https://huggingface.co/new-space) with **SDK = Docker** (CPU basic free tier, 16 GB RAM).
+   - Connect or push this GitHub repo (`Sunny-IIIT/skin-lesion`) — Hugging Face automatically builds `Dockerfile` on port `7860` and gives you a permanent public URL (`https://huggingface.co/spaces/<your-user>/<space-name>`) you can link right here!
+3. **Render (One-click Blueprint via included `render.yaml`):**
+   - Connect `Sunny-IIIT/skin-lesion` at [dashboard.render.com](https://dashboard.render.com) as a **Blueprint** or **Web Service (Docker)** to get a public `https://*.onrender.com` demo URL.
 
 ---
 

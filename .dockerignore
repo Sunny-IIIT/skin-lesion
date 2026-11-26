@@ -1,0 +1,11 @@
+.git
+.venv
+__pycache__
+*.pyc
+frontend/node_modules
+frontend/.next
+frontend/out
+checkpoints
+outputs
+data/ham10000
+data/isic2018
