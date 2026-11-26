@@ -1,0 +1,7 @@
+image_id,lesion_id,dx,dx_type,age,sex,localization
+SAMPLE_NV_001,LESION_S01,nv,synthetic_demo,45,unknown,back
+SAMPLE_MEL_002,LESION_S02,mel,synthetic_demo,45,unknown,back
+SAMPLE_BKL_003,LESION_S03,bkl,synthetic_demo,45,unknown,back
+SAMPLE_VASC_004,LESION_S04,vasc,synthetic_demo,45,unknown,back
+SAMPLE_BCC_005,LESION_S05,bcc,synthetic_demo,45,unknown,back
+SAMPLE_NV_006,LESION_S06,nv,synthetic_demo,45,unknown,back
